@@ -102,7 +102,7 @@ export function Sources() {
   async function startCheckout() {
     try {
       const res = await fetch(
-        'https://web-production-6adc6.up.railway.app/create-checkout-session',
+        'https://billing.vokrix.co/create-checkout-session',
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },

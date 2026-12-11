@@ -96,7 +96,7 @@ export function Tickets() {
       setShowForm(false)
       fetchTickets()
       // Also send notification email via billing webhook
-      fetch('https://web-production-6adc6.up.railway.app/send-support-ticket', {
+      fetch('https://billing.vokrix.co/send-support-ticket', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: user.email, subject: subject.trim(), message: message.trim(), priority, product_name: PRODUCT_NAME }),
